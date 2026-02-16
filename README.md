@@ -7,15 +7,15 @@ The objective is to understand whether startup funding follows cyclical patterns
 
 Research Questions:
 
-Does startup funding in India exhibit cyclical behavior?
+1. Does startup funding in India exhibit cyclical behavior?
 
-Is average funding per deal increasing over time?
+2. Is average funding per deal increasing over time?
 
-How concentrated is capital allocation across industry sectors?
+3. How concentrated is capital allocation across industry sectors?
 
-How concentrated is funding among individual startups?
+4. How concentrated is funding among individual startups?
 
-Does sector-level concentration vary across funding cycles?
+5. Does sector-level concentration vary across funding cycles?
 
 Dataset:
 The analysis uses the Indian Startups Funding (2015–2021) dataset available on Kaggle.
@@ -23,43 +23,43 @@ Only the period 2015–2019 is included in the final analysis due to data comple
 
 Data cleaning steps:
 
-Schema normalization across multiple CSV files.
+1. Schema normalization across multiple CSV files.
 
-Standardization of funding amounts to USD.
+2. Standardization of funding amounts to USD.
 
-Handling of non-numeric entries (e.g., "Undisclosed").
+3. Handling of non-numeric entries (e.g., "Undisclosed").
 
-Conversion of date fields to datetime format.
+4. Conversion of date fields to datetime format.
 
-Removal of incomplete records for time-based analysis.
+5. Removal of incomplete records for time-based analysis.
 
 Methodology:
 
-The study follows a descriptive empirical approach:
+1. The study follows a descriptive empirical approach:
 
-Year-wise aggregation of total funding and deal counts.
+2. Year-wise aggregation of total funding and deal counts.
 
-Calculation of average funding per deal.
+3. Calculation of average funding per deal.
 
-Sector-level funding aggregation and cumulative share computation.
+4. Sector-level funding aggregation and cumulative share computation.
 
-Startup-level concentration analysis (Top 5, Top 10, Top 20).
+5. Startup-level concentration analysis (Top 5, Top 10, Top 20).
 
-Year-wise sector concentration measurement (Top 3 and Top 5 per year).
+6. Year-wise sector concentration measurement (Top 3 and Top 5 per year).
 
-All calculations were performed using Python (pandas library).
+7. All calculations were performed using Python (pandas library).
 
 Key Findings:
 
-Startup funding exhibits non-monotonic cyclical behavior.
+1. Startup funding exhibits non-monotonic cyclical behavior.
 
-Average funding per deal increases over time despite declining deal counts.
+2. Average funding per deal increases over time despite declining deal counts.
 
-A small number of sectors capture a disproportionate share of total funding.
+3. A small number of sectors capture a disproportionate share of total funding.
 
-Funding is heavily concentrated among a limited number of startups.
+4. Funding is heavily concentrated among a limited number of startups.
 
-Sector concentration intensifies during peak funding years.
+5. Sector concentration intensifies during peak funding years.
 
 Notes:
 This study is descriptive in nature and does not attempt to establish causal relationships. The objective is to provide a structured empirical characterization of funding patterns and capital allocation in the Indian startup ecosystem.
